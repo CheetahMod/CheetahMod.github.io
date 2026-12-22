@@ -68,7 +68,7 @@ if (locale !== 'en') {
     }
 }
 
-document.title = `${settingsTranslations.title} - DinosaurMod`;
+document.title = `${settingsTranslations.title} - CheetahMod`;
 
 const theme = getInitialDarkMode() ? 'dark' : 'light';
 document.body.setAttribute('theme', theme);
@@ -264,11 +264,11 @@ const Tags = ({ manifest }) => (
                 style={{display: "inline-flex", alignItems: "center", gap: "5px"}}
             >
                 <img
-                    src="https://dinosaurmod.github.io/favicon.ico"
+                    src="https://cheetahmod.github.io/favicon.ico"
                     style={{width: "13px", height: "13px"}}
-                    alt="DinosaurMod Icon"
+                    alt="CheetahMod Icon"
                 />
-                {settingsTranslations.tagDinosaurMod}
+                {settingsTranslations.tagCheetahMod}
             </span>
         )}
     </span>
@@ -1212,7 +1212,7 @@ class AddonSettingsComponent extends React.Component {
                         id="addonSettingsComponent"
                         actor="AddonSettingsComponent"
                         header={"Addons"}
-                        title={`${settingsTranslations.title} - DinosaurMod`}
+                        title={`${settingsTranslations.title} - CheetahMod`}
                         visible={this.props.visible}
                         onItemSelected={this.props.handleItemSelect}
                         onRequestClose={this.props.onRequestClose}

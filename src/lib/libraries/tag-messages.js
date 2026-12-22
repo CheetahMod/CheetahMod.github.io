@@ -142,8 +142,8 @@ export default defineMessages({
         id: 'gui.libraryTags.guns'
     },
     dinosaurmod: {
-        defaultMessage: 'DinosaurMod',
-        description: 'Tag for filtering a library by DinosaurMod',
+        defaultMessage: 'CheetahMod',
+        description: 'Tag for filtering a library by CheetahMod',
         id: 'gui.libraryTags.dinosaurmod'
     },
     penguinmod: {

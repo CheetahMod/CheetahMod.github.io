@@ -54,16 +54,16 @@ const Credits = () => (
     <main className={styles.main}>
         <header className={styles.headerContainer}>
             <h1 className={styles.headerText}>
-                DinosaurMod Credits
+                CheetahMod Credits
             </h1>
         </header>
         <section>
-            <h1>Dinosaurmod</h1>
+            <h1>CheetahMod</h1>
         </section>
         <section>
             <h2>Thank you</h2>
             <p>
-                Without Penguinmod, DinosaurMod may have never existed.
+                CheetahMod is a fork of DinosaurMod, which builds on PenguinMod.
                 Thank you to everyone who worked on Scratch, TurboWarp & Penguinmod,
                 you have made many people be able to make whatever they can imagine.
             </p>
@@ -80,13 +80,13 @@ const Credits = () => (
             </a>
             <h2>Contributors</h2>
             <p>
-                DinosaurMod is made by a single developer.
-                A list is below, but you can also check <a href="https://github.com/orgs/DinosaurMod/people">our GitHub</a> incase this one is out of date.
+                CheetahMod is a community fork of DinosaurMod.
+                You can check the <a href="https://github.com/CheetahMod/CheetahMod.github.io">CheetahMod repository</a> for the current source.
             </p>
             <UserList users={UserData.pmDevelopers} />
             <p><i>The list order is randomized on each refresh.</i></p>
             <p>
-                We've also included work from other open-source projects inside of DinosaurMod.
+                CheetahMod also includes work from other open-source projects.
                 Here's a list of some other projects you should check out:
             </p>
             <UserList users={UserData.pmCodeUsedFrom} />
@@ -100,7 +100,7 @@ const Credits = () => (
         </section>
         <section>
             <h2>GitHub Pages</h2>
-            <p>We currently use <a href="https://pages.github.com/">GitHub Pages</a> to host DinosaurMod.</p>
+            <p>We currently use <a href="https://pages.github.com/">GitHub Pages</a> to host CheetahMod.</p>
             <a href="https://pages.github.com/">
                 <img
                     src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/collections/github-pages-examples/github-pages-examples.png"
@@ -137,12 +137,12 @@ const Credits = () => (
             <p><i>The list order is randomized on each refresh.</i></p>
         </section>
         <section>
-            <h1>Dinosaurmod, PenguinMod & TurboWarp</h1>
+            <h1>CheetahMod, DinosaurMod, PenguinMod & TurboWarp</h1>
         </section>
         <section>
             <h2>Extensions</h2>
             <p><i>
-                If you are an extension developer who wants their extension removed from DinosaurMod's extensions list,
+                If you are an extension developer who wants their extension removed from CheetahMod's extensions list,
                 let me know as soon as you can. I'll get it removed as soon as i'm able to.
             </i></p>
             <p>
@@ -239,7 +239,7 @@ const Credits = () => (
                 hopefully the same number of languages can be supported. It'll take a while until we get there though.
             </p>
             <p>
-                Dinosaurmod is finally (so so so slowly) getting translated into other languages.
+                CheetahMod is finally (so so so slowly) getting translated into other languages.
                 But it will take a very long while. Hopefully the same number of languages can be supported.
             </p>
             <p>Contributors (also includes contributors from the home page):</p>

@@ -126,9 +126,9 @@ const manifest = {
       }
     },
     {
-      "name": "DinosaurMod",
+      "name": "CheetahMod",
       "id": "dinosaurmod",
-      "description": "DinosaurMod version of Scratch 3.0 blocks",
+      "description": "CheetahMod version of Scratch 3.0 blocks",
       "values": {
         "paddingSize": 90,
         "cornerSize": 200,

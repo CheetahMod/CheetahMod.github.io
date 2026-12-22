@@ -1,7 +1,7 @@
 {
-  "short_name": "DinosaurMod",
-  "name": "DinosaurMod",
-  "description": "Mod of PenguinMod that was made to allow for really cool projects on PenguinMod.",
+  "short_name": "CheetahMod",
+  "name": "CheetahMod",
+  "description": "A mod of PenguinMod with new blocks, extensions, and features.",
   "icons": [
     {
       "src": "images/192.png",

@@ -143,8 +143,8 @@ const Footer = () => (
             <div className={styles.footerText}>
                 <FormattedMessage
                     // eslint-disable-next-line max-len
-                    defaultMessage="Dinosaurmod, PenguinMod and TurboWarp are not affiliated with Scratch, the Scratch Team, or the Scratch Foundation."
-                    description="Disclaimer that Dinosaurmod, PenguinMod and TurboWarp are not connected to Scratch"
+                    defaultMessage="CheetahMod, PenguinMod and TurboWarp are not affiliated with Scratch, the Scratch Team, or the Scratch Foundation."
+                    description="Disclaimer that CheetahMod, PenguinMod and TurboWarp are not connected to Scratch"
                     id="tw.footer.disclaimer"
                 />
             </div>
@@ -173,7 +173,7 @@ const Footer = () => (
                     </a>
                 </div>
                 <div className={styles.footerSection}>
-                    <a href="https://dinosaurmod.github.io/Dinosaurmod-Packager">
+                    <a href="https://dinosaurmod.github.io/CheetahMod-Packager">
                         {/* Do not translate */}
                         {'DinosaurMod Packager'}
                     </a>
@@ -208,14 +208,14 @@ const Footer = () => (
                     </a>
                 </div>
                 <div className={styles.footerSection}>
-                    <a href="https://github.com/Dinosaurmod/dinosaurmod.github.io/issues">
+                    <a href="https://github.com/CheetahMod/CheetahMod.github.io/issues">
                         <FormattedMessage
                             defaultMessage="Feedback & Bugs"
                             description="Link to feedback/bugs page"
                             id="tw.feedback"
                         />
                     </a>
-                    <a href="https://github.com/Dinosaurmod">
+                    <a href="https://github.com/CheetahMod">
                         <FormattedMessage
                             defaultMessage="Source Code"
                             description="Link to source code"
@@ -483,8 +483,8 @@ class Interface extends React.Component {
                                 <p>
                                     {/*<FormattedMessage
                                         // eslint-disable-next-line max-len
-                                        defaultMessage="<a style='color: #80F41A; cursor: pointer;'>Dinosaurmod</a> is a mod of <a style='color: #00C3FF; cursor: pointer;' href='https://penguinmod.com'>Penguinmod</a> that adds new blocks and features in extensions or the main toolbox. <a style='color: #00C3FF; cursor: pointer;' href='https://penguinmod.com'>Penguinmod</a> is a cool mod of <a style='color: #FF4C4C; cursor: pointer;' href='https://turbowarp.org'>turbowarp</a> to share projects with other people. <a style='color: #FF4C4C; cursor: pointer;' href='https://turbowarp.org'>TurboWarp</a> is a <a style='color: #FCA919; cursor: pointer;' href='https://scratch.mit.edu'>Scratch</a> mod that compiles projects to JavaScript to make them run really fast. Try it out by choosing an uploaded project below or making your own in the editor."
-                                        description="Description of Dinosaurmod, PenguinMod and TurboWarp"
+                                        defaultMessage="<a style='color: #80F41A; cursor: pointer;'>CheetahMod</a> is a mod of <a style='color: #00C3FF; cursor: pointer;' href='https://penguinmod.com'>Penguinmod</a> that adds new blocks and features in extensions or the main toolbox. <a style='color: #00C3FF; cursor: pointer;' href='https://penguinmod.com'>Penguinmod</a> is a cool mod of <a style='color: #FF4C4C; cursor: pointer;' href='https://turbowarp.org'>turbowarp</a> to share projects with other people. <a style='color: #FF4C4C; cursor: pointer;' href='https://turbowarp.org'>TurboWarp</a> is a <a style='color: #FCA919; cursor: pointer;' href='https://scratch.mit.edu'>Scratch</a> mod that compiles projects to JavaScript to make them run really fast. Try it out by choosing an uploaded project below or making your own in the editor."
+                                        description="Description of CheetahMod, PenguinMod and TurboWarp"
                                         id="tw.home.description"
                                     />*/}
                                     <span>
@@ -493,9 +493,9 @@ class Interface extends React.Component {
                                                 color: '#7DD100',
                                                 cursor: 'pointer'
                                             }}
-                                            href={'https://dinosaurmod.github.io/Dino-Home'}
+                                            href={'https://cheetahmod.github.io/'}
                                         >
-                                            Dinosaurmod
+                                            CheetahMod
                                         </a>
                                          is a mod of 
                                         <a 

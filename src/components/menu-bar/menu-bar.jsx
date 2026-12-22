@@ -456,13 +456,13 @@ class MenuBar extends React.Component {
                     <div className={styles.fileGroup}>
                     <div className={classNames(styles.menuBarItem)}>
                             <img
-                                alt="DinosaurMod"
+                                alt="CheetahMod"
                                 className={classNames(styles.scratchLogo, styles.clickable)}
                                 id={(window.location.pathname).includes("editor.html") ? "gui-editor-logo" : "gui-main-logo"}
                                 draggable={false}
                                 src={this.props.logo}
                                 onClick={() => {
-                                    window.location.href = "https://dinosaurmod.github.io/Dino-Home"
+                                    window.location.href = "https://cheetahmod.github.io/"
                                 }}
                             />
                         </div>

@@ -8,7 +8,7 @@ const showSaveFilePicker = fileName => window.showSaveFilePicker({
     ...(!isTypeFilterAvailable() ? {} : {
         types: [
             {
-                description: 'DinosaurMod Project',
+                description: 'CheetahMod Project',
                 accept: {
                     'application/x.scratch.sb3': '.dino'
                 }
@@ -54,7 +54,7 @@ const showOpenFilePicker = async () => {
                     }
                 },
                 {
-                    description: 'DinosaurMod Project',
+                    description: 'CheetahMod Project',
                     accept: {
                         'application/x.scratch.sb3': ['.dino']
                     }
