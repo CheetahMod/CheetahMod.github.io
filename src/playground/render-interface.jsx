@@ -173,7 +173,7 @@ const Footer = () => (
                     </a>
                 </div>
                 <div className={styles.footerSection}>
-                    <a href="https://dinosaurmod.github.io/CheetahMod-Packager">
+                    <a href="https://dinosaurmod.github.io/Dinosaurmod-Packager">
                         {/* Do not translate */}
                         {'DinosaurMod Packager'}
                     </a>

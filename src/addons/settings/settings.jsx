@@ -268,7 +268,7 @@ const Tags = ({ manifest }) => (
                     style={{width: "13px", height: "13px"}}
                     alt="CheetahMod Icon"
                 />
-                {settingsTranslations.tagCheetahMod}
+                {settingsTranslations.tagDinosaurMod}
             </span>
         )}
     </span>

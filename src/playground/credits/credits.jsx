@@ -80,8 +80,8 @@ const Credits = () => (
             </a>
             <h2>Contributors</h2>
             <p>
-                CheetahMod is a community fork of DinosaurMod.
-                You can check the <a href="https://github.com/CheetahMod/CheetahMod.github.io">CheetahMod repository</a> for the current source.
+                CheetahMod is a fork of DinosaurMod.
+                You can check the <a href="https://github.com/CheetahMod/CheetahMod.github.io">CheetahMod repository</a> for the source and project history. The lists below acknowledge contributors to PenguinMod and other upstream projects.
             </p>
             <UserList users={UserData.pmDevelopers} />
             <p><i>The list order is randomized on each refresh.</i></p>
